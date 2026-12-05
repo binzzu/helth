@@ -1,0 +1,7 @@
+project_id = "helth"
+
+[functions.analyze-food]
+verify_jwt = true
+
+[functions.search-food]
+verify_jwt = true
