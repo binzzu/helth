@@ -43,7 +43,7 @@ export default function App() {
     <div className="min-h-dvh md:flex">
       <aside className="hidden md:flex md:w-56 md:flex-col md:gap-1 md:border-r md:border-slate-800 md:p-4 md:sticky md:top-0 md:h-dvh">
         <div className="mb-6 flex items-center gap-2 px-2 text-lg font-bold">
-          <img src="/icon.svg" className="h-8 w-8" alt="" /> 헬스 기록
+          <img src={`${import.meta.env.BASE_URL}icon.svg`} className="h-8 w-8" alt="" /> 헬스 기록
         </div>
         {NAV.map((n) => (
           <NavLink
